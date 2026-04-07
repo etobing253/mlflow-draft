@@ -1,0 +1,5 @@
+city,bedrooms,bathrooms,sqft_living,sqft_lot,sqft_above,sqft_basement,floors,waterfront,view,condition,yr_built,yr_renovated,price
+Redmond,4.0,2.5,1940,10500,1140,800,1.0,False,0,4,1976,1992,"$550,000.00"
+Seattle,2.0,1.0,880,6380,880,No,1.0,False,0,3,1938,1994,"$490,000.00"
+Redmond,2.0,2.0,1350,2560,1350,No,1.0,False,0,3,1976,No,"$335,000.00"
+Maple Valley,4.0,2.5,2710,35868,2710,No,2.0,False,0,3,1989,No,"$482,000.00"

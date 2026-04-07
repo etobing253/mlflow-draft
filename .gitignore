@@ -1,0 +1,6 @@
+tmp/
+data/
+**/__pycache__/
+mlruns/
+mlartifacts/
+downloaded_model/
